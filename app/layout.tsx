@@ -13,6 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  icons: { icon: { url: "/favicon-32.png", type: "image/png", sizes: "32x32" } },
   title: "LangGraph Lab",
   description: "LangGraph 核心能力交互式学习",
 };
